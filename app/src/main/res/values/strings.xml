@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AGY</string>
+    <string name="remote_control_url">https://antigravity.google.com</string>
+    <string name="loading_subtitle">Đang kết nối Antigravity Remote Control…</string>
+    <string name="error_title">Không thể tải trang</string>
+    <string name="error_subtitle">Kiểm tra kết nối mạng hoặc thử mở trực tiếp bằng trình duyệt.</string>
+    <string name="btn_retry">Thử lại</string>
+    <string name="btn_open_browser">Mở bằng trình duyệt</string>
+    <string name="toast_invalid_url">URL không hợp lệ (chỉ hỗ trợ http/https)</string>
+</resources>
